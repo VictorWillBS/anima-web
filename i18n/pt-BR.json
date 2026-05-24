@@ -1,0 +1,74 @@
+{
+  "common": {
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "delete": "Excluir",
+    "edit": "Editar",
+    "loading": "Carregando...",
+    "error": "Ocorreu um erro. Tente novamente.",
+    "success": "Operação realizada com sucesso."
+  },
+  "auth": {
+    "login": "Entrar",
+    "logout": "Sair",
+    "email": "E-mail",
+    "password": "Senha",
+    "loginTitle": "Acessar o Anima",
+    "invalidCredentials": "E-mail ou senha incorretos."
+  },
+  "patients": {
+    "title": "Pacientes",
+    "new": "Novo paciente",
+    "form": {
+      "fullName": "Nome completo",
+      "email": "E-mail",
+      "phone": "Telefone",
+      "dateOfBirth": "Data de nascimento"
+    },
+    "empty": "Nenhum paciente cadastrado ainda."
+  },
+  "appointments": {
+    "title": "Agenda",
+    "new": "Agendar consulta",
+    "status": {
+      "scheduled": "Agendada",
+      "completed": "Realizada",
+      "canceled": "Cancelada",
+      "no_show": "Falta"
+    }
+  },
+  "financial": {
+    "title": "Financeiro",
+    "status": {
+      "pending": "Pendente",
+      "paid": "Pago",
+      "no_show": "Falta"
+    }
+  },
+  "account": {
+    "plan": {
+      "title": "Meu Plano",
+      "currentPlan": "Plano atual",
+      "beta": "Anima Beta — Gratuito",
+      "nextPlan": "Próximo plano",
+      "pro": "Anima Pro — R$ 49,90/mês",
+      "betaNotice": "Você será notificado com 60 dias de antecedência antes do início da cobrança.",
+      "subscribeDisabled": "Disponível após o beta"
+    },
+    "referrals": {
+      "title": "Indique colegas",
+      "yourCode": "Seu código",
+      "shareLink": "Link de indicação",
+      "referred": "Indicados cadastrados",
+      "qualified": "Indicações qualificadas",
+      "pending": "Pendentes",
+      "nextMilestone": "Faltam {count} indicações qualificadas para {discount}% off vitalício."
+    }
+  },
+  "errors": {
+    "notFound": "Página não encontrada.",
+    "unauthorized": "Acesso não autorizado.",
+    "forbidden": "Você não tem permissão para acessar este recurso.",
+    "serverError": "Erro interno. Nossa equipe foi notificada."
+  }
+}
